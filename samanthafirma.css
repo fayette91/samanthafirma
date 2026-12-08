@@ -37,7 +37,7 @@
 
 .samm-s-bx:hover img {transition: all ease-in-out 0.7s; filter: grayscale(1) brightness(40%)}
 
-.samm-ic {width: auto; height: auto; margin: -180px 0px 0px 80px; position: absolute; font-size: 140px; color: var(--ciudadanos); transition: all ease-in-out 0.7s; opacity: 0; filter: blur(2px)}
+.samm-ic {width: auto; height: auto; margin: -160px 0px 0px 80px; position: absolute; font-size: 140px; color: var(--ciudadanos); transition: all ease-in-out 0.7s; opacity: 0; filter: blur(2px)}
 
 .samm-s-bx:hover .samm-ic {transition: all ease-in-out 0.7s; opacity: 0.5; transition-delay: 0.5s; filter:blur(0px)}
 
